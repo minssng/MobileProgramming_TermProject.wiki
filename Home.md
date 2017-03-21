@@ -20,9 +20,13 @@ such as chatting among users through the network.
 
 Roles of each member(which person in the team is going to assume primary responsibility 
 for which parts of the project (including the proposal, final report, and presentation)
+
 Ahn - GPS interworking (Google Maps). final presentation.
+
 Kim - Database management. first presentation. GitHub management.  
+
 Park - Server management, add chatting function. Second presentation.
+
 ALL - Making PPTs, reports. Application design.  
 
 Your time line!!-make sure to clearly indicate how half the project 
