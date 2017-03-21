@@ -20,17 +20,17 @@ such as chatting among users through the network.
 
 Roles of each member(which person in the team is going to assume primary responsibility 
 for which parts of the project (including the proposal, final report, and presentation)
-Ahn - GPS 연동 (Google Maps), final presentation.
-Kim - 데이터베이스 관리. first presentation. GitHub management.  
-Park - 서버 관리, 채팅 기능 추가. second presentation.
-ALL - Making PPTs, reports. application design.  
+Ahn - GPS interworking (Google Maps). final presentation.
+Kim - Database management. first presentation. GitHub management.  
+Park - Server management, add chatting function. Second presentation.
+ALL - Making PPTs, reports. Application design.  
 
 Your time line!!-make sure to clearly indicate how half the project 
 will be done by mid-term progress presentation (5/18) 
 Everyday 17:00 ~ 19:00
 1 week - Topic selection, Design the overall structure of application.
-2 week - Layout 디자인 (1) - Frame of screen uing view, widget, layout.
-3 week - Layout 디자인 (2) - Image, Detailed design.
+2 week - Layout design (1) - Frame of screen uing view, widget, layout.
+3 week - Layout design (2) - Image, Detailed design.
 4 week - Main programming (1) - Connection between activity and fragment.
 5 week - Mid Term Exam ; cheking overall.
 6 week - Main programming (2_1) - GPS, Database, Server, Chatting Programming
