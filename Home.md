@@ -1,18 +1,15 @@
 Welcome to the MobileProgramming_TermProject wiki!
 
-The title : ZZAK
+The title : ZZAK(짝)
 
 Member information(+e-mail address) : 
- Ahn ki hun 201233317 ohmy3soo@nate.com
- Kim min seong 201233299 kin0eat@naver.com
- Park heon 201233308 honeyvvvv@gmail.com
+ Ahn Kihun 201233317 ohmy3soo@nate.com
+ Kim Minseong 201233299 kin0eat@naver.com
+ Park Heon 201233308 honeyvvvv@gmail.com
 
-Brief description : GPS와 맵데이터 통한 근거리 사용자들 간의 커뮤니케이션을 지원
- 
-Target : 주변에 있는 사람에 대한 정보를 원하는 사람.
- 
-Contents(in details) : 자신의 근거리에 있는 대상들 중에 원하는 조건을 충족하는 대상을 찾아 커뮤니케이션을 할 수 있는 기능을 제공
- 
+Brief description : To support communication between local users using GPS and map data. 
+Target : People who want information about people around you.
+Contents(in details) : Provide the service to communicate with users who are close to their own by finding a target that meets the desired conditions. 
 Key features(advantages) : GPS 기능을 이용하여 자신의 현재 위치 및 근거리의 있는 대상들을 표시하고, 데이터베이스를 활용하여 유저들의 정보를 저장 및 검색할 수 있게 해주고, 네트워크를 통해 그 유저들간의 채팅과 같은 커뮤니케이션 기능을 제공한다.
  
 Roles of each member(which person in the team is going to assume primary responsibility for which parts of the project (including the proposal, final report, and presentation)
