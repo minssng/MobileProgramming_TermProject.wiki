@@ -3,8 +3,11 @@ Welcome to the MobileProgramming_TermProject wiki!
 The title : ZZAK(짝)
 
 Member information(+e-mail address) : 
+
  Ahn Kihun 201233317 ohmy3soo@nate.com
+
  Kim Minseong 201233299 kin0eat@naver.com
+
  Park Heon 201233308 honeyvvvv@gmail.com
 
 Brief description : To support communication between local users using GPS and map data. 
