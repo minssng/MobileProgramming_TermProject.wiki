@@ -1,6 +1,6 @@
 Welcome to the MobileProgramming_TermProject wiki!
 
-The title : ZZAK(짝)
+The title : Take a trip picture
 
 Member information(+e-mail address) : 
 
@@ -10,16 +10,13 @@ Member information(+e-mail address) :
 
  Park Heon 201233308 honeyvvvv@gmail.com
 
-Brief description : To support communication between local users using GPS and map data. 
+Brief description : An application that can capture the memories and photos left by the travel route.
 
-Target : People who want information about people around you.
+Target : Everyone on the trip
 
-Contents(in details) : Provide the service to communicate with users who are close to their own 
-by finding a target that meets the desired conditions. 
+Contents(in details) :  Based on the map, you can leave the route to be moved, and you can leave photos, comments, etc. on what is happening on the map. For example, information about people you met while traveling, accommodation, and meals.
 
-Key features(advantages) : It uses the GPS functions to display it's current location and nearby objects, 
-to store and retrieve information of users by utilizing the database, and to provide communication functions 
-such as chatting among users through the network.
+Key features(advantages) : GPS, Uploading, Downloading
 
 Roles of each member(which person in the team is going to assume primary responsibility 
 for which parts of the project (including the proposal, final report, and presentation)
